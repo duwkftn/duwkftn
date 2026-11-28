@@ -32,6 +32,7 @@
 |---|---|---|
 | [위험 평가 · 처리 계획](https://github.com/duwkftn/risk-assessment) | 위험도 계산, 처리 유형·조치 기간 제안, 정보보호 대책 명세서, 방법론 4종 비교 | [열기](https://duwkftn.github.io/risk-assessment/) |
 | [보안 솔루션 운영 점검 콘솔](https://github.com/duwkftn/Security-Solution-Inspection-Console) | 솔루션 운영 현황 점검, 미준수·개선안, 정기 점검 계획표, 개념 카드 | [열기](https://duwkftn.github.io/Security-Solution-Inspection-Console/) |
+| [패치·변경 관리 시뮬레이터](https://github.com/duwkftn/patch-change-sim) | 공지 시급성·영향 분류, 적용 계획·변경 관리 문서, 확률적 실패와 롤백, 적용 보고서 자동 작성 | [열기](https://duwkftn.github.io/patch-change-sim/) |
 
 ## 클라우드 인프라 실습
 
