@@ -22,7 +22,7 @@
 | 프로젝트 | 내용 | 데모 |
 |---|---|---|
 | [리눅스 자산 점검 세트](https://github.com/duwkftn/report) | 읽기 전용 Python 점검 스크립트(18개 항목), 자산 대장, 점검 결과서 | [열기](https://duwkftn.github.io/report/) |
-| [계정·비밀번호 설계 실습실](https://github.com/duwkftn/port) | 계정 점검 체크리스트, 정책별 공격 성공 시간, PAM·sshd 설정 생성 | [열기](https://duwkftn.github.io/port/) |
+| [계정·비밀번호 설계 실습실](https://github.com/duwkftn/account-password-lab) | 계정 점검 체크리스트, 정책별 공격 성공 시간, PAM·sshd 설정 생성 | [열기](https://duwkftn.github.io/account-password-lab/) |
 | [SQL 인젝션 실습 랩](https://github.com/duwkftn/SQLi-Lab-Vulnerable-vs-Safe-Login) | 브라우저 안 실제 SQLite로 취약 vs 바인딩 비교, DB 최소 권한, WAF 로그 | [열기](https://duwkftn.github.io/SQLi-Lab-Vulnerable-vs-Safe-Login/) |
 | [시큐어코딩 약점 찾기 퀴즈](https://github.com/duwkftn/secure-coding-quiz) | 5개 언어 30문제, 보안약점 14종, 수정 코드 자동 판정 | [열기](https://duwkftn.github.io/secure-coding-quiz/) |
 
