@@ -26,7 +26,7 @@
 | [SQL 인젝션 실습 랩](https://github.com/duwkftn/SQLi-Lab-Vulnerable-vs-Safe-Login) | 브라우저 안 실제 SQLite로 취약 vs 바인딩 비교, DB 최소 권한, WAF 로그 | [열기](https://duwkftn.github.io/SQLi-Lab-Vulnerable-vs-Safe-Login/) |
 | [시큐어코딩 약점 찾기 퀴즈](https://github.com/duwkftn/secure-coding-quiz) | 5개 언어 30문제, 보안약점 14종, 수정 코드 자동 판정 | [열기](https://duwkftn.github.io/secure-coding-quiz/) |
 | [NCS 종합 점검 서버](https://github.com/duwkftn/ncs-assessment-server) | Node 서버(무의존), 정답 서버 전용·세션·CSRF·CSP, 빈칸 자동 채점, 서술형 루브릭 초안→교수 확정, 정답률·변별도 → SPEC 반영 | [열기](https://duwkftn.github.io/ncs-assessment-server/) |
-| [NCS CTF 플랫폼](https://github.com/duwkftn/ncs-ctf-platform) | 능력단위별 증거 분석 문제 12개(풀이기 테스트로 검증), 해시 플래그·오답 제한, 동적 점수·순위 동결, NCS 성취표 | [열기](https://duwkftn.github.io/ncs-ctf-platform/) |
+| [NCS CTF 플랫폼](https://github.com/duwkftn/ncs-ctf-platform) | 13장 서버를 이어 쓴 CTF: 팀별 동적 플래그(HMAC)·제출 제한, 결함 제보함 5단계·수정·재확인, 공격·보고·방어 점수 | [열기](https://duwkftn.github.io/ncs-ctf-platform/) |
 
 ## 정보보호 관리 · 운영
 
