@@ -25,6 +25,7 @@
 | [계정·비밀번호 설계 실습실](https://github.com/duwkftn/account-password-lab) | 계정 점검 체크리스트, 정책별 공격 성공 시간, PAM·sshd 설정 생성 | [열기](https://duwkftn.github.io/account-password-lab/) |
 | [SQL 인젝션 실습 랩](https://github.com/duwkftn/SQLi-Lab-Vulnerable-vs-Safe-Login) | 브라우저 안 실제 SQLite로 취약 vs 바인딩 비교, DB 최소 권한, WAF 로그 | [열기](https://duwkftn.github.io/SQLi-Lab-Vulnerable-vs-Safe-Login/) |
 | [시큐어코딩 약점 찾기 퀴즈](https://github.com/duwkftn/secure-coding-quiz) | 5개 언어 30문제, 보안약점 14종, 수정 코드 자동 판정 | [열기](https://duwkftn.github.io/secure-coding-quiz/) |
+| [NCS 종합 점검 서버](https://github.com/duwkftn/ncs-assessment-server) | Node 서버(무의존), 정답 서버 전용·세션·CSRF·CSP, 빈칸 자동 채점, 서술형 루브릭 초안→교수 확정, 정답률·변별도 → SPEC 반영 | [열기](https://duwkftn.github.io/ncs-assessment-server/) |
 
 ## 정보보호 관리 · 운영
 
@@ -40,4 +41,4 @@
 
 ## 기술
 
-`JavaScript` `HTML/CSS` `Python` `Docker` `Kubernetes` `Jenkins` `Terraform` · 참고 기준: ISO/IEC 27001·27005·27035, NIST SP 800-41·800-61, RFC 3227, 정보통신망법, 개인정보 보호법
+`JavaScript` `Node.js` `HTML/CSS` `Python` `Docker` `Kubernetes` `Jenkins` `Terraform` · 참고 기준: ISO/IEC 27001·27005·27035, NIST SP 800-41·800-61, RFC 3227, 정보통신망법, 개인정보 보호법
