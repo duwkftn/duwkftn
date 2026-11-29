@@ -9,6 +9,7 @@
 | [로그 상관분석 타임라인](https://github.com/duwkftn/log-correlation) | 로그 5종을 공통 스키마로 정규화, 출발지 IP·시간 창 상관 분석, 정탐 판정 점수, 4W 초안 | [열기](https://duwkftn.github.io/log-correlation/) |
 | [침해사고 대응 분기 시뮬레이터](https://github.com/duwkftn/ir-branch-sim) | 대응 7단계 분기형 시나리오 5개, 선택에 따른 증거 소실·장애 지속, 보고서 채점 | [열기](https://duwkftn.github.io/ir-branch-sim/) |
 | [정탐·오탐 판정 훈련](https://github.com/duwkftn/log_trainer) | 결정표 기반 판정 + 근거 문장 채점, 시나리오 생성기 | [열기](https://duwkftn.github.io/log_trainer/) |
+| [탐지 룰 배틀과 학기 대시보드](https://github.com/duwkftn/detection-rule-battle) | 6·7장 로그를 무작위 재생, 조건·임계치 룰 언어(정규식 없음), 정탐×1−오탐×2−미탐×1−실행 시간 실시간 점수판, 13·14·15장 학기 대시보드 | [열기](https://duwkftn.github.io/detection-rule-battle/) |
 
 ## 네트워크 보안
 
